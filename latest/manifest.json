@@ -1,25 +1,25 @@
 {
   "format": 1,
-  "version": "2026.12.22-1135",
-  "created": "2026-12-22T11:35:48Z",
+  "version": "2026.12.23-1128",
+  "created": "2026-12-23T11:28:16Z",
   "packages": {
     "asn": {
       "file": "asn.tar.gz",
-      "size": 4835278,
-      "sha256": "6b6a514d33c1f0e999bd0634b493f17872bfdd8bc23b4561df45429361e29502",
-      "content_hash": "851c4dc12ce8edf21a4ec8c3af25814f2f82df8d2276b20b4adec13007a5c173",
-      "entries": 97757,
-      "ipv4_prefixes": 428390,
-      "ipv6_prefixes": 98675
+      "size": 4838480,
+      "sha256": "5c1fb8bf6ee09fe2adc630d7cde7aae5df2508fb063a2cd302bd3e1fe7a2cd84",
+      "content_hash": "c5dec597105f22c5e2addd42fd21e41e4e467e71942409dec48b5135a9f039f4",
+      "entries": 97773,
+      "ipv4_prefixes": 428897,
+      "ipv6_prefixes": 98818
     },
     "geoip": {
       "file": "geoip.tar.gz",
-      "size": 868467,
-      "sha256": "466e7abbf71730936c14f84085626562bddaf99ce4d508d1323e5b87b46997b1",
-      "content_hash": "07ecdaea40f1beee4017584b074e7760d9dcc4a2a0ff172824af7faa47f869f3",
+      "size": 868645,
+      "sha256": "8de8786b4a896c51eb0565ce04b6e2fde77a3e2fb6b2e76cda58cca08e0499dd",
+      "content_hash": "61d113ebaeca623c9f667c5cecd68858e541c971fb3b1013dc24e85331fbae30",
       "entries": 238,
-      "ipv4_prefixes": 180525,
-      "ipv6_prefixes": 70122
+      "ipv4_prefixes": 180560,
+      "ipv6_prefixes": 70128
     }
   }
 }
